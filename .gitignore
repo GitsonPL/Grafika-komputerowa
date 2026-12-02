@@ -1,0 +1,7 @@
+__pycache__/
+zadanie3/SMILEsmileD/
+zadanie3/dane/
+zadanie3/runs/
+zadanie3/wyniki/
+*.pt
+.venv/
